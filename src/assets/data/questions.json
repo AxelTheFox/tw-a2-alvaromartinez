@@ -40,6 +40,126 @@
         "explanation": "Una dirección IP identifica una interfaz de red dentro de una red IP."
     },
     {
+        "id": 16,
+        "topic": "Redes",
+        "question": "¿Qué protocolo asigna direcciones IP automáticamente?",
+        "options": ["DNS", "DHCP", "FTP", "SMTP"],
+        "correctAnswer": 1,
+        "explanation": "DHCP asigna automáticamente direcciones IP y otros parámetros de configuración de red."
+    },
+    {
+        "id": 17,
+        "topic": "Redes",
+        "question": "¿Qué significa DNS?",
+        "options": ["Domain Name System", "Digital Network Service", "Data Name Server", "Domain Network Security"],
+        "correctAnswer": 0,
+        "explanation": "DNS traduce nombres de dominio en direcciones IP."
+    },
+    {
+        "id": 18,
+        "topic": "Redes",
+        "question": "¿Qué cable se utiliza habitualmente en redes Ethernet?",
+        "options": ["Coaxial de antena", "Par trenzado", "Cable HDMI", "Cable SATA"],
+        "correctAnswer": 1,
+        "explanation": "El cable de par trenzado, como Cat 5e o Cat 6, se utiliza habitualmente en redes Ethernet."
+    },
+    {
+        "id": 19,
+        "topic": "Redes",
+        "question": "¿Qué puerto utiliza habitualmente HTTP?",
+        "options": ["21", "25", "80", "443"],
+        "correctAnswer": 2,
+        "explanation": "HTTP utiliza habitualmente el puerto TCP 80."
+    },
+    {
+        "id": 20,
+        "topic": "Redes",
+        "question": "¿Qué puerto utiliza habitualmente HTTPS?",
+        "options": ["22", "53", "80", "443"],
+        "correctAnswer": 3,
+        "explanation": "HTTPS utiliza habitualmente el puerto TCP 443."
+    },
+    {
+        "id": 21,
+        "topic": "Redes",
+        "question": "¿Qué dispositivo conecta varios equipos dentro de una LAN?",
+        "options": ["Switch", "Módem", "Impresora", "Firewall"],
+        "correctAnswer": 0,
+        "explanation": "El switch conecta dispositivos dentro de una red local y reenvía las tramas según sus direcciones MAC."
+    },
+    {
+        "id": 22,
+        "topic": "Redes",
+        "question": "¿Qué significa WLAN?",
+        "options": ["Wide Local Access Network", "Wireless Local Area Network", "Web Linked Area Node", "Wired Local Area Network"],
+        "correctAnswer": 1,
+        "explanation": "WLAN es una red de área local inalámbrica."
+    },
+    {
+        "id": 23,
+        "topic": "Redes",
+        "question": "¿Qué protocolo permite transferir archivos entre equipos?",
+        "options": ["DNS", "DHCP", "FTP", "ARP"],
+        "correctAnswer": 2,
+        "explanation": "FTP es un protocolo diseñado para transferir archivos entre sistemas."
+    },
+    {
+        "id": 24,
+        "topic": "Redes",
+        "question": "¿Qué significa MAC en una dirección de red?",
+        "options": ["Main Access Code", "Multiple Area Connection", "Managed Access Control", "Media Access Control"],
+        "correctAnswer": 3,
+        "explanation": "MAC significa Media Access Control y forma parte de la identificación de las interfaces de red."
+    },
+    {
+        "id": 25,
+        "topic": "Redes",
+        "question": "¿Qué comando permite comprobar la conectividad con otro equipo?",
+        "options": ["ping", "mkdir", "copy", "format"],
+        "correctAnswer": 0,
+        "explanation": "El comando ping envía mensajes de prueba para comprobar si otro dispositivo responde."
+    },
+    {
+        "id": 26,
+        "topic": "Redes",
+        "question": "¿Qué protocolo se utiliza para enviar correo electrónico?",
+        "options": ["POP3", "SMTP", "IMAP", "HTTP"],
+        "correctAnswer": 1,
+        "explanation": "SMTP se utiliza para enviar mensajes de correo electrónico."
+    },
+    {
+        "id": 27,
+        "topic": "Redes",
+        "question": "¿Cuál es la longitud de una dirección IPv4?",
+        "options": ["16 bits", "64 bits", "32 bits", "128 bits"],
+        "correctAnswer": 2,
+        "explanation": "IPv4 utiliza direcciones de 32 bits."
+    },
+    {
+        "id": 28,
+        "topic": "Redes",
+        "question": "¿Qué tecnología permite conectar dispositivos mediante ondas de radio en una red local?",
+        "options": ["Ethernet", "SATA", "HDMI", "Wi-Fi"],
+        "correctAnswer": 3,
+        "explanation": "Wi-Fi permite conectar dispositivos a una red mediante comunicación inalámbrica."
+    },
+    {
+        "id": 29,
+        "topic": "Redes",
+        "question": "¿Qué función tiene un firewall?",
+        "options": ["Filtrar el tráfico de red", "Aumentar la memoria RAM", "Almacenar archivos", "Convertir señales de vídeo"],
+        "correctAnswer": 0,
+        "explanation": "Un firewall controla el tráfico de red según unas reglas de seguridad."
+    },
+    {
+        "id": 30,
+        "topic": "Redes",
+        "question": "¿Qué significa WAN?",
+        "options": ["Wireless Access Number", "Wide Area Network", "Web Area Node", "Wired Access Network"],
+        "correctAnswer": 1,
+        "explanation": "WAN es una red de área amplia que conecta dispositivos o redes a grandes distancias."
+    },
+    {
         "id": 6,
         "topic": "Hardware",
         "question": "¿Qué componente se considera el cerebro del ordenador?",
@@ -80,6 +200,126 @@
         "explanation": "La fuente transforma y distribuye la energía eléctrica necesaria para los componentes."
     },
     {
+        "id": 31,
+        "topic": "Hardware",
+        "question": "¿Qué componente conecta los diferentes elementos del ordenador?",
+        "options": ["Tarjeta gráfica", "Disco duro", "Placa base", "Ventilador"],
+        "correctAnswer": 2,
+        "explanation": "La placa base permite la comunicación entre los distintos componentes del ordenador."
+    },
+    {
+        "id": 32,
+        "topic": "Hardware",
+        "question": "¿Qué significa SSD?",
+        "options": ["System Storage Device", "Serial System Disk", "Solid Software Drive", "Solid State Drive"],
+        "correctAnswer": 3,
+        "explanation": "SSD significa Solid State Drive, una unidad de almacenamiento que utiliza memoria flash."
+    },
+    {
+        "id": 33,
+        "topic": "Hardware",
+        "question": "¿Qué componente disipa el calor del procesador?",
+        "options": ["Disipador", "Fuente de alimentación", "Disco duro", "Tarjeta de sonido"],
+        "correctAnswer": 0,
+        "explanation": "El disipador ayuda a transferir y eliminar el calor generado por el procesador."
+    },
+    {
+        "id": 34,
+        "topic": "Hardware",
+        "question": "¿Qué tipo de memoria conserva los datos sin alimentación?",
+        "options": ["RAM", "ROM", "Caché", "Registros"],
+        "correctAnswer": 1,
+        "explanation": "La memoria ROM es no volátil y conserva su contenido sin alimentación eléctrica."
+    },
+    {
+        "id": 35,
+        "topic": "Hardware",
+        "question": "¿Qué unidad se utiliza para medir la frecuencia de un procesador?",
+        "options": ["Voltios", "Bytes", "Hercios", "Amperios"],
+        "correctAnswer": 2,
+        "explanation": "La frecuencia de un procesador se mide en hercios, habitualmente gigahercios."
+    },
+    {
+        "id": 36,
+        "topic": "Hardware",
+        "question": "¿Qué componente permite conectar el ordenador a una red Ethernet?",
+        "options": ["Tarjeta de sonido", "GPU", "Controladora SATA", "Tarjeta de red"],
+        "correctAnswer": 3,
+        "explanation": "La tarjeta de red proporciona la interfaz necesaria para conectarse a una red Ethernet."
+    },
+    {
+        "id": 37,
+        "topic": "Hardware",
+        "question": "¿Qué es la memoria caché de la CPU?",
+        "options": ["Memoria rápida que almacena datos de uso frecuente", "Un disco externo", "Una memoria de almacenamiento permanente", "Un tipo de conexión USB"],
+        "correctAnswer": 0,
+        "explanation": "La memoria caché almacena datos e instrucciones utilizados frecuentemente para acelerar el procesamiento."
+    },
+    {
+        "id": 38,
+        "topic": "Hardware",
+        "question": "¿Qué conector se utiliza habitualmente para transmitir vídeo digital a un monitor?",
+        "options": ["RJ45", "HDMI", "PS/2", "SATA"],
+        "correctAnswer": 1,
+        "explanation": "HDMI transmite señales digitales de vídeo y audio."
+    },
+    {
+        "id": 39,
+        "topic": "Hardware",
+        "question": "¿Qué componente almacena los datos de forma permanente?",
+        "options": ["RAM", "Caché", "SSD", "Registro de CPU"],
+        "correctAnswer": 2,
+        "explanation": "Un SSD permite almacenar datos de forma persistente incluso cuando el equipo está apagado."
+    },
+    {
+        "id": 40,
+        "topic": "Hardware",
+        "question": "¿Qué significa BIOS?",
+        "options": ["Basic Internet Operating System", "Binary Input Output Software", "Built-in Operating Service", "Basic Input/Output System"],
+        "correctAnswer": 3,
+        "explanation": "BIOS significa Basic Input/Output System y participa en la inicialización del hardware durante el arranque."
+    },
+    {
+        "id": 41,
+        "topic": "Hardware",
+        "question": "¿Cuál de estos dispositivos es un periférico de entrada?",
+        "options": ["Teclado", "Monitor", "Altavoces", "Impresora"],
+        "correctAnswer": 0,
+        "explanation": "El teclado permite introducir datos y órdenes en el ordenador."
+    },
+    {
+        "id": 42,
+        "topic": "Hardware",
+        "question": "¿Qué función tiene la tarjeta gráfica?",
+        "options": ["Gestionar la alimentación", "Procesar y generar imágenes", "Almacenar archivos", "Controlar el teclado"],
+        "correctAnswer": 1,
+        "explanation": "La tarjeta gráfica procesa los datos gráficos y genera la señal de imagen."
+    },
+    {
+        "id": 43,
+        "topic": "Hardware",
+        "question": "¿Qué tipo de conector se utiliza habitualmente para conectar un disco SATA?",
+        "options": ["HDMI", "USB-C", "SATA", "VGA"],
+        "correctAnswer": 2,
+        "explanation": "Los conectores SATA permiten conectar unidades de almacenamiento compatibles."
+    },
+    {
+        "id": 44,
+        "topic": "Hardware",
+        "question": "¿Qué es un periférico de salida?",
+        "options": ["Ratón", "Escáner", "Micrófono", "Monitor"],
+        "correctAnswer": 3,
+        "explanation": "El monitor muestra visualmente la información procesada por el ordenador."
+    },
+    {
+        "id": 45,
+        "topic": "Hardware",
+        "question": "¿Qué componente convierte la corriente eléctrica para alimentar el ordenador?",
+        "options": ["Fuente de alimentación", "Procesador", "Memoria RAM", "Placa de red"],
+        "correctAnswer": 0,
+        "explanation": "La fuente de alimentación transforma la corriente alterna en corriente continua adecuada para los componentes."
+    },
+    {
         "id": 11,
         "topic": "Sistemas Operativos",
         "question": "¿Cuál de estos sistemas operativos es de código abierto?",
@@ -118,5 +358,125 @@
         "options": ["General User Internet", "Graphical User Interface", "Global Utility Input", "General Unified Interface"],
         "correctAnswer": 1,
         "explanation": "GUI significa Graphical User Interface, es decir, interfaz gráfica de usuario."
+    },
+    {
+        "id": 46,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué parte del sistema operativo gestiona la comunicación con el hardware?",
+        "options": ["Escritorio", "Núcleo o kernel", "Navegador", "Procesador de textos"],
+        "correctAnswer": 1,
+        "explanation": "El kernel es el núcleo del sistema operativo y gestiona recursos como la CPU, memoria y dispositivos."
+    },
+    {
+        "id": 47,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué significa multitarea?",
+        "options": ["Utilizar varios discos", "Tener varios usuarios", "Ejecutar varias tareas de forma concurrente", "Instalar varios sistemas operativos"],
+        "correctAnswer": 2,
+        "explanation": "La multitarea permite gestionar varios procesos de forma concurrente."
+    },
+    {
+        "id": 48,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué sistema operativo desarrolla Apple para sus ordenadores Mac?",
+        "options": ["Ubuntu", "Windows", "Android", "macOS"],
+        "correctAnswer": 3,
+        "explanation": "macOS es el sistema operativo utilizado en los ordenadores Mac de Apple."
+    },
+    {
+        "id": 49,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué es un sistema de archivos?",
+        "options": ["Un método para organizar y almacenar archivos", "Un componente físico", "Un programa antivirus", "Un protocolo de red"],
+        "correctAnswer": 0,
+        "explanation": "El sistema de archivos organiza cómo se guardan, identifican y recuperan los datos en una unidad."
+    },
+    {
+        "id": 50,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué extensión suele tener un ejecutable de Windows?",
+        "options": [".txt", ".exe", ".jpg", ".mp3"],
+        "correctAnswer": 1,
+        "explanation": "La extensión .exe se utiliza habitualmente para archivos ejecutables de Windows."
+    },
+    {
+        "id": 51,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué función tiene el administrador de tareas?",
+        "options": ["Diseñar páginas web", "Crear redes físicas", "Supervisar procesos y recursos del sistema", "Editar imágenes"],
+        "correctAnswer": 2,
+        "explanation": "El administrador de tareas permite supervisar aplicaciones, procesos y consumo de recursos."
+    },
+    {
+        "id": 52,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué es una máquina virtual?",
+        "options": ["Un ordenador portátil", "Un disco externo", "Un dispositivo USB", "Un entorno que emula un sistema informático"],
+        "correctAnswer": 3,
+        "explanation": "Una máquina virtual permite ejecutar un sistema operativo invitado en un entorno virtualizado."
+    },
+    {
+        "id": 53,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué comando de Linux permite listar archivos y directorios?",
+        "options": ["ls", "cd", "pwd", "mkdir"],
+        "correctAnswer": 0,
+        "explanation": "El comando ls muestra el contenido de un directorio."
+    },
+    {
+        "id": 54,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué comando permite cambiar de directorio en Linux?",
+        "options": ["ls", "cd", "rm", "cat"],
+        "correctAnswer": 1,
+        "explanation": "El comando cd permite cambiar el directorio de trabajo actual."
+    },
+    {
+        "id": 55,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué es un controlador o driver?",
+        "options": ["Un tipo de archivo multimedia", "Un sistema de archivos", "Un software que permite al sistema comunicarse con un dispositivo", "Un lenguaje de programación"],
+        "correctAnswer": 2,
+        "explanation": "Un driver permite que el sistema operativo controle y se comunique con un dispositivo de hardware."
+    },
+    {
+        "id": 56,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué significa GUI en un sistema operativo?",
+        "options": ["General Utility Internet", "Global User Information", "General User Instruction", "Graphical User Interface"],
+        "correctAnswer": 3,
+        "explanation": "Una GUI es una interfaz gráfica que permite interactuar mediante ventanas, iconos y menús."
+    },
+    {
+        "id": 57,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué es un usuario administrador?",
+        "options": ["Una cuenta con permisos elevados para gestionar el sistema", "Un usuario sin contraseña", "Un usuario que solo puede navegar", "Un programa del sistema"],
+        "correctAnswer": 0,
+        "explanation": "Una cuenta administradora dispone de permisos para realizar cambios importantes en el sistema."
+    },
+    {
+        "id": 58,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué función tiene la memoria virtual?",
+        "options": ["Sustituir físicamente la CPU", "Utilizar almacenamiento para ampliar el espacio de memoria disponible", "Aumentar la velocidad de Internet", "Guardar copias de seguridad automáticamente"],
+        "correctAnswer": 1,
+        "explanation": "La memoria virtual utiliza espacio de almacenamiento como apoyo a la memoria RAM."
+    },
+    {
+        "id": 59,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué sistema operativo móvil está basado en el núcleo Linux?",
+        "options": ["Windows", "macOS", "Android", "MS-DOS"],
+        "correctAnswer": 2,
+        "explanation": "Android utiliza un núcleo basado en Linux."
+    },
+    {
+        "id": 60,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué es el arranque o boot de un ordenador?",
+        "options": ["La eliminación de archivos", "La instalación de una impresora", "La conexión a Internet", "El proceso de inicio del sistema operativo"],
+        "correctAnswer": 3,
+        "explanation": "El arranque es el proceso mediante el cual se inicializa el hardware y se carga el sistema operativo."
     }
 ]
