@@ -1,1 +1,45 @@
-<p>quiz works!</p>
+<main class="min-h-screen bg-slate-950 text-white px-4 py-10">
+    <div class="max-w-3xl mx-auto">
+        @if (quizService.currentQuestion(); as question) {
+            <header class="mb-8">
+                <div class="flex justify-between items-center mb-4">
+                    <span class="text-blue-400 font-semibold">{{ question.topic }}</span>
+                    <span class="text-slate-400">Pregunta {{ quizService.currentIndex() + 1 }} / {{ quizService.totalQuestions() }}</span>
+                </div>
+                <div class="w-full bg-slate-800 rounded-full h-3">
+                    <div class="bg-blue-500 h-3 rounded-full transition-all" [style.width.%]="quizService.progress()"></div>
+                </div>
+            </header>
+            <section class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10">
+                <div class="flex justify-between items-center mb-8">
+                    <span class="text-slate-400 text-sm">Tiempo restante</span>
+                    <span class="font-bold text-xl" [class.text-red-400]="timeLeft() <= 10" [class.text-green-400]="timeLeft() > 10">⏱️ {{ timeLeft() }} s</span>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-bold mb-8">{{ question.question }}</h1>
+                <div class="space-y-4">
+                    @for (option of question.options; track $index) {
+                        <button type="button" (click)="selectAnswer($index)" [disabled]="quizService.answers()[question.id] !== undefined"
+                        class="w-full text-left p-4 rounded-xl border border-slate-700 bg-slate-800 hover:bg-slate-700 transition-all disabled:cursor-not-allowed"
+                        [class.border-green-500]="quizService.answers()[question.id] === $index && $index === question.correctAnswer"
+                        [class.bg-green-500/10]="quizService.answers()[question.id] === $index && $index === question.correctAnswer"
+                        [class.border-red-500]="quizService.answers()[question.id] === $index && $index !== question.correctAnswer"
+                        [class.bg-red-500/10]="quizService.answers()[question.id] === $index && $index !== question.correctAnswer">
+                            <span class="font-semibold mr-3">{{ ['A', 'B', 'C', 'D'][$index] }}.</span>{{ option }}</button>
+                    }
+                </div>
+                @if (quizService.answers()[question.id] !== undefined) {
+                    <div class="mt-6 p-4 rounded-xl bg-slate-800 border border-slate-700">
+                        @if (quizService.answers()[question.id] === question.correctAnswer) { <p class="text-green-400 font-bold mb-2">¡Respuesta correcta!</p>}
+                        @else { <p class="text-red-400 font-bold mb-2">Respuesta incorrecta</p><p class="text-slate-300 text-sm mb-2">La respuesta correcta es:
+                            {{ question.options[question.correctAnswer] }}</p>
+                        }
+                        <p class="text-slate-400 text-sm">{{ question.explanation }}</p>
+                    </div>
+                }
+                <button type="button" (click)="nextQuestion()" [disabled]="quizService.answers()[question.id] === undefined"
+                class="w-full mt-8 bg-blue-600 hover:bg-blue-500 disabled:bg-slate-700 disabled:cursor-not-allowed font-bold py-4 rounded-xl transition-all">
+                {{ quizService.currentIndex() === quizService.totalQuestions() - 1 ? 'Ver resultados' : 'Siguiente pregunta →' }}</button>
+            </section>
+        }
+    </div>
+</main>
