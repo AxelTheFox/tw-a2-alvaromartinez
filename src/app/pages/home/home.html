@@ -1,1 +1,52 @@
-<p>home works!</p>
+<main class="min-h-screen bg-slate-950 text-white flex items-center justify-center px-4 py-10">
+    <div class="w-full max-w-3xl">
+        <header class="text-center mb-10">
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-blue-600 mb-5">
+                <span class="text-3xl">🧠</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-4">Quiz <span class="text-blue-500">Master</span></h1>
+            <p class="text-slate-400 text-lg">Pon a prueba tus conocimientos y demuestra lo que sabes.</p>
+        </header>
+        <section class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold mb-2">¡Prepárate para el reto!</h2>
+                <p class="text-slate-400">Selecciona un tema y configura tu cuestionario.</p>
+            </div>
+            <!-- Error de carga -->
+            @if (quizService.loadError()) { <div class="bg-red-500/10 border border-red-500/30 text-red-400 rounded-xl p-4 mb-6">{{ quizService.loadError() }}</div> }
+            <!-- Cargando -->
+            @if (quizService.questions().length === 0 && !quizService.loadError()) { <p class="text-slate-400 mb-6">Cargando preguntas...</p> }
+            <!-- Contenido del cuestionario -->
+            @if (quizService.questions().length > 0) {
+                <div class="mb-6">
+                    <label for="topic" class="block text-sm font-semibold text-slate-300 mb-3">Selecciona el tema</label>
+                    <select id="topic" [value]="selectedTopic()" (change)="onTopicChange($event)"
+                    class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-4 text-white outline-none focus:ring-2 focus:ring-blue-500">
+                    @for (topic of quizService.topics(); track topic) { <option [value]="topic">{{ topic }}</option> }
+                    </select>
+                </div>
+                <div class="mb-8">
+                    <label for="questionCount" class="block text-sm font-semibold text-slate-300 mb-3">Número de preguntas</label>
+                    <select id="questionCount" [value]="selectedCount()" (change)="onCountChange($event)"
+                    class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-4 text-white outline-none focus:ring-2 focus:ring-blue-500">
+                        @for (count of questionOptions(); track count) { <option [value]="count">{{ count }} preguntas</option> }
+                    </select>
+                    <p class="text-sm text-slate-500 mt-2">Disponibles: {{ availableQuestions() }} preguntas.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="bg-slate-800/70 rounded-xl p-4 text-center">
+                        <p class="text-2xl mb-1">🎯</p><p class="text-sm text-slate-400">Preguntas aleatorias</p>
+                    </div>
+                    <div class="bg-slate-800/70 rounded-xl p-4 text-center">
+                        <p class="text-2xl mb-1">⏱️</p><p class="text-sm text-slate-400">Tiempo limitado</p>
+                    </div>
+                </div>
+                <!-- Botón -->
+                <button type="button" (click)="startQuiz()" [disabled]="availableQuestions() === 0"
+                class="w-full bg-blue-600 hover:bg-blue-500 disabled:bg-slate-700 disabled:cursor-not-allowed text-white font-bold py-4 rounded-xl transition-all duration-200 shadow-lg">
+                Comenzar cuestionario →</button>
+            }
+        </section>
+        <footer class="text-center mt-8 text-slate-600 text-sm">Quiz Master · Aprende, practica y mejora.</footer>
+    </div>
+</main>
