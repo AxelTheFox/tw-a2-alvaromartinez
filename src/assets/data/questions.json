@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "topic": "Redes",
+        "question": "¿Qué significa LAN?",
+        "options": ["Local Area Network", "Large Access Network", "Linked Area Node", "Local Access Number"],
+        "correctAnswer": 0,
+        "explanation": "LAN significa Local Area Network y permite conectar dispositivos dentro de un área local."
+    },
+    {
+        "id": 2,
+        "topic": "Redes",
+        "question": "¿Qué dispositivo conecta diferentes redes?",
+        "options": ["Switch", "Router", "Hub", "Repetidor"],
+        "correctAnswer": 1,
+        "explanation": "El router conecta diferentes redes y permite dirigir los paquetes de datos entre ellas."
+    },
+    {
+        "id": 3,
+        "topic": "Redes",
+        "question": "¿Qué protocolo se utiliza para navegar por páginas web de forma segura?",
+        "options": ["FTP", "HTTP", "HTTPS", "SMTP"],
+        "correctAnswer": 2,
+        "explanation": "HTTPS utiliza cifrado TLS para proteger la comunicación entre el navegador y el servidor."
+    },
+    {
+        "id": 4,
+        "topic": "Redes",
+        "question": "¿Cuántas capas tiene el modelo OSI?",
+        "options": ["4", "5", "6", "7"],
+        "correctAnswer": 3,
+        "explanation": "El modelo OSI está formado por siete capas."
+    },
+    {
+        "id": 5,
+        "topic": "Redes",
+        "question": "¿Qué identifica una dirección IP?",
+        "options": ["Un usuario", "Una interfaz de red", "Un archivo", "Un programa"],
+        "correctAnswer": 1,
+        "explanation": "Una dirección IP identifica una interfaz de red dentro de una red IP."
+    },
+    {
+        "id": 6,
+        "topic": "Hardware",
+        "question": "¿Qué componente se considera el cerebro del ordenador?",
+        "options": ["RAM", "Disco duro", "CPU", "Fuente de alimentación"],
+        "correctAnswer": 2,
+        "explanation": "La CPU ejecuta instrucciones y realiza operaciones de procesamiento."
+    },
+    {
+        "id": 7,
+        "topic": "Hardware",
+        "question": "¿Qué tipo de memoria pierde su contenido al apagar el ordenador?",
+        "options": ["SSD", "RAM", "ROM", "Memoria flash"],
+        "correctAnswer": 1,
+        "explanation": "La memoria RAM es volátil, por lo que pierde su contenido cuando deja de recibir alimentación."
+    },
+    {
+        "id": 8,
+        "topic": "Hardware",
+        "question": "¿Qué componente se encarga principalmente de procesar los gráficos?",
+        "options": ["GPU", "CPU", "BIOS", "RAM"],
+        "correctAnswer": 0,
+        "explanation": "La GPU está especializada en el procesamiento de gráficos y operaciones paralelas."
+    },
+    {
+        "id": 9,
+        "topic": "Hardware",
+        "question": "¿Qué conexión se utiliza habitualmente para conectar periféricos?",
+        "options": ["HDMI", "USB", "VGA", "RJ45"],
+        "correctAnswer": 1,
+        "explanation": "USB es una interfaz muy utilizada para conectar periféricos y transferir datos."
+    },
+    {
+        "id": 10,
+        "topic": "Hardware",
+        "question": "¿Qué función tiene la fuente de alimentación?",
+        "options": ["Almacenar datos", "Procesar instrucciones", "Suministrar energía a los componentes", "Mostrar imágenes"],
+        "correctAnswer": 2,
+        "explanation": "La fuente transforma y distribuye la energía eléctrica necesaria para los componentes."
+    },
+    {
+        "id": 11,
+        "topic": "Sistemas Operativos",
+        "question": "¿Cuál de estos sistemas operativos es de código abierto?",
+        "options": ["Windows", "macOS", "Linux", "iOS"],
+        "correctAnswer": 2,
+        "explanation": "Linux es un sistema operativo de código abierto cuyo código puede estudiarse y modificarse."
+    },
+    {
+        "id": 12,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué función tiene un sistema operativo?",
+        "options": ["Gestionar los recursos del ordenador", "Fabricar componentes", "Crear conexiones físicas", "Aumentar la memoria RAM"],
+        "correctAnswer": 0,
+        "explanation": "El sistema operativo administra el hardware, los procesos, la memoria y los archivos."
+    },
+    {
+        "id": 13,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué sistema de archivos se utiliza habitualmente en Windows?",
+        "options": ["EXT4", "APFS", "NTFS", "HFS+"],
+        "correctAnswer": 2,
+        "explanation": "NTFS es el sistema de archivos habitual en las instalaciones modernas de Windows."
+    },
+    {
+        "id": 14,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué es un proceso?",
+        "options": ["Un programa en ejecución", "Un dispositivo físico", "Un tipo de memoria", "Una conexión de red"],
+        "correctAnswer": 0,
+        "explanation": "Un proceso es una instancia de un programa que se está ejecutando."
+    },
+    {
+        "id": 15,
+        "topic": "Sistemas Operativos",
+        "question": "¿Qué significa GUI?",
+        "options": ["General User Internet", "Graphical User Interface", "Global Utility Input", "General Unified Interface"],
+        "correctAnswer": 1,
+        "explanation": "GUI significa Graphical User Interface, es decir, interfaz gráfica de usuario."
+    }
+]
