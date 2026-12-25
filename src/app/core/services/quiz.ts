@@ -2,6 +2,15 @@ import { Injectable, inject, signal, computed } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import type { Question } from '../../models/question.model';
 
+export interface QuizResult {
+    id: number;
+    topic: string;
+    date: string;
+    score: number;
+    total: number;
+    percentage: number;
+}
+
 @Injectable({ providedIn: 'root' })
 export class QuizService {
     private http = inject(HttpClient);
@@ -11,6 +20,27 @@ export class QuizService {
     answers = signal<Record<number, number>>({});
     isFinished = signal(false);
     loadError = signal<string | null>(null);
+    history = signal<QuizResult[]>(this.loadHistory());
+
+    private loadHistory(): QuizResult[] {
+        try { return JSON.parse(localStorage.getItem('quizHistory') || '[]') as QuizResult[];
+        } catch { return []; }
+    }
+
+    private saveResult(): void {
+        const result: QuizResult = {
+            id: Date.now(),
+            topic: this.quizQuestions()[0]?.topic ?? 'General',
+            date: new Date().toISOString(),
+            score: this.score(),
+            total: this.totalQuestions(),
+            percentage: this.totalQuestions() > 0 ? Math.round((this.score() / this.totalQuestions()) * 100) : 0
+        };
+
+        const updatedHistory = [result, ...this.history()];
+        this.history.set(updatedHistory);
+        localStorage.setItem('quizHistory', JSON.stringify(updatedHistory));    
+    }
     
     topics = computed(() => { return [...new Set(this.questions().map(question => question.topic))]; });
     currentQuestion = computed(() => { return this.quizQuestions()[this.currentIndex()] ?? null; });
@@ -67,7 +97,11 @@ export class QuizService {
         else this.finishQuiz();
     }
 
-    finishQuiz(): void { this.isFinished.set(true); }
+    finishQuiz(): void {
+        if (this.isFinished()) return;
+        this.isFinished.set(true);
+        this.saveResult();
+    }
 
     resetQuiz(): void {
         this.quizQuestions.set([]);
