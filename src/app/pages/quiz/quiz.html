@@ -36,9 +36,8 @@
                         <p class="text-slate-400 text-sm">{{ question.explanation }}</p>
                     </div>
                 }
-                <button type="button" (click)="nextQuestion()" [disabled]="quizService.answers()[question.id] === undefined"
-                class="w-full mt-8 bg-blue-600 hover:bg-blue-500 disabled:bg-slate-700 disabled:cursor-not-allowed font-bold py-4 rounded-xl transition-all">
-                {{ quizService.currentIndex() === quizService.totalQuestions() - 1 ? 'Ver resultados' : 'Siguiente pregunta →' }}</button>
+                <button type="button" (click)="nextQuestion()" class="w-full mt-8 bg-blue-600 hover:bg-blue-500 disabled:bg-slate-700 disabled:cursor-not-allowed font-bold
+                py-4 rounded-xl transition-all">{{ quizService.currentIndex() === quizService.totalQuestions() - 1 ? 'Ver resultados' : 'Siguiente pregunta →' }}</button>
             </section>
         }
     </div>
