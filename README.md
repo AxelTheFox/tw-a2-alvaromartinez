@@ -1,59 +1,51 @@
-# TwA2Alvaromartinez
+# Quiz Master - Cuestionario interactivo
+Aplicación web de cuestionarios interactivos sobre **Redes, Hardware y Sistemas Operativos**, desarrollada con Angular y Tailwind CSS. Permite responder preguntas, consultar los resultados y repasar las preguntas falladas.
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
+## Características
+- 60 preguntas organizadas en tres temas (20 por tema).
+- Selección del tema y del número de preguntas.
+- Cuestionarios con temporizador de 30 segundos por pregunta.
+- Corrección automática con feedback visual y explicaciones.
+- Pantalla final con puntuación, porcentaje y revisión de respuestas.
+- Historial de resultados guardado mediante localStorage.
+- Modo de repaso con las preguntas contestadas incorrectamente.
+- Diseño responsive para móviles, tablets y ordenadores.
 
-## Development server
+## Tecnologías
+- Angular
+- TypeScript
+- Tailwind CSS 4
+- HTML5
+- CSS3
+- JSON
+- localStorage
 
-To start a local development server, run:
+## Instalación y ejecución
+Clonar el repositorio:
+```bash
+git clone https://github.com/AxelTheFox/tw-a2-alvaromartinez.git
+cd tw-a2-alvaromartinez
+```
 
+Instalar dependencias:
+```bash
+npm install
+```
+
+Iniciar el proyecto:
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Abrir en el navegador: `http://localhost:4200`
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Estructura de componentes
+- **app.ts:** componente principal y configuración de la aplicación.
+- **home.ts:** pantalla inicial para seleccionar el tema y comenzar los cuestionarios.
+- **quiz.ts:** gestiona las preguntas, respuestas y temporizador.
+- **results.ts:** muestra los resultados, las correcciones y el historial.
+- **quiz.ts (servicio):** gestiona las preguntas, la puntuación, el historial y el modo repaso mediante signals.
+- **question.model.ts:** define la estructura de las preguntas.
+- **questions.json:** contiene las 60 preguntas de los tres temas.
+- **app.routes.ts:** define las rutas de la aplicación.
+- **styles.css:** contiene los estilos globales y la configuración de Tailwind CSS.
